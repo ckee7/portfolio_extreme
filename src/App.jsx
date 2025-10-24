@@ -6,7 +6,7 @@ import { feature } from "topojson-client";
 /**
  * How to use
  * 1) Save as src/App.jsx (or Home.jsx and import in main).
- * 2) Put your profile photo at: /src/assets/profile.jpg (or update paths below).
+ * 2) Put your profile photo at: /profile.jpg (or update paths below).
  * 3) Install: npm i react-simple-maps d3-geo
  * 4) Start:   npm run dev
  * 5) If you want to tweak colors, see TravelMap() palette near the bottom.
@@ -45,7 +45,7 @@ function SiteNav() {
         <div className="flex h-16 items-center justify-between">
           <a href="#home" className="flex items-center gap-3">
             <img
-              src="/src/assets/profile.jpg"
+              src="/profile.jpg"
               alt="Christopher Kee headshot"
               className="h-9 w-9 rounded-full object-cover ring-2 ring-neutral-200"
             />
@@ -104,7 +104,7 @@ function Hero() {
       <div className="relative mx-auto w-full max-w-sm">
         <div className="absolute -inset-2 rounded-3xl bg-neutral-200/60 blur-2xl" aria-hidden />
         <img
-          src="/src/assets/profile.jpg"
+          src="/profile.jpg"
           alt="Christopher Kee portrait"
           className="relative z-10 aspect-[4/5] w-full rounded-3xl object-cover shadow-2xl"
         />
